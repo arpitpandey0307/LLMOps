@@ -1,0 +1,32 @@
+[
+  {
+    "question": "How long does standard shipping usually take after dispatch?",
+    "ground_truth": "Standard shipping typically takes 3–7 business days after dispatch. This is an estimate, not a guarantee.",
+    "source": "shipping_policy.txt"
+  },
+  {
+    "question": "How many days do I have to return an eligible product?",
+    "ground_truth": "Most eligible products may be returned within 30 calendar days after delivery, unless a product-specific return window applies.",
+    "source": "return_policy.txt"
+  },
+  {
+    "question": "What should I do if my order arrived damaged?",
+    "ground_truth": "Contact customer support within 7 calendar days after delivery, include the order number and photos when possible, and wait for verification. A verified damaged item may qualify for a replacement or full refund including standard shipping charges.",
+    "source": "refund_policy.txt"
+  },
+  {
+    "question": "Who pays return shipping if I simply changed my mind?",
+    "ground_truth": "The customer pays return shipping for a change-of-mind return unless the product listing, checkout terms, promotion, or applicable law provides otherwise.",
+    "source": "return_policy.txt"
+  },
+  {
+    "question": "How long does a refund take to appear after it is approved?",
+    "ground_truth": "The application processes an approved refund within 5 business days after inspection or approval. The payment provider may take an additional 5–10 business days to post the funds.",
+    "source": "refund_policy.txt"
+  },
+  {
+    "question": "Which credit cards can I use to pay?",
+    "ground_truth": "The available policies do not specify which credit cards are accepted. Contact customer support for payment-method information.",
+    "source": null
+  }
+]
